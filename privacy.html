@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TabKeep Privacy Policy</title>
+<style>
+  body{margin:0;background:#F5F6F9;color:#0B1B3F;font:16px/1.6 'Segoe UI',system-ui,Arial,sans-serif}
+  main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:34px;letter-spacing:-.02em;margin:0 0 4px}
+  h2{font-size:20px;margin:36px 0 8px}
+  .muted{color:#4A5568}
+  table{border-collapse:collapse;width:100%;background:#fff;border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid #E2E6EE;vertical-align:top}
+  th{background:#E8EEFD}
+  code{background:#E8EEFD;padding:1px 6px;border-radius:5px;font-size:14px}
+  a{color:#2B59E0}
+</style>
+</head>
+<body>
+<main>
+<h1>TabKeep Privacy Policy</h1>
+<p class="muted">Last updated: 2026-11-29</p>
+<p>TabKeep is a tab and session manager for Chrome. It is built so that your browsing data never leaves your computer.</p>
+
+<h2>What TabKeep stores, and where</h2>
+<p>TabKeep saves the web address (URL), page title, pinned state and tab-group name and color of the tabs in your <strong>normal</strong> browser windows. This is what lets it restore your sessions.</p>
+<ul>
+<li>It is stored <strong>only in your browser</strong>, using the browser's local extension storage.</li>
+<li>It is <strong>never sent to the developer or to any server</strong>. TabKeep has no servers and no analytics, and it does not use trackers or advertising.</li>
+<li><strong>Private (incognito) windows are never read or saved.</strong></li>
+<li>Only <code>http</code> and <code>https</code> pages are saved. Browser pages (such as <code>chrome://</code> pages) and other extension pages are skipped.</li>
+</ul>
+
+<h2>The one network request</h2>
+<p>If you buy TabKeep Pro, the license key you paste into the extension is sent to <strong>Gumroad</strong> (<code>api.gumroad.com</code>) to check that it is valid. Nothing else is sent: no tabs, no history, no device identifiers. The key is stored locally. Free users make no network requests at all.</p>
+
+<h2>Permissions, and why</h2>
+<table>
+<tr><th>Permission</th><th>Why it is needed</th></tr>
+<tr><td><code>tabs</code>, <code>tabGroups</code></td><td>Read open tabs and tab groups so they can be saved, and recreate them when you restore.</td></tr>
+<tr><td><code>storage</code>, <code>unlimitedStorage</code></td><td>Keep your sessions and snapshots on your computer.</td></tr>
+<tr><td><code>alarms</code></td><td>Take automatic snapshots on a schedule.</td></tr>
+<tr><td><code>downloads</code></td><td>Pro automatic backups: write a backup file to your Downloads folder.</td></tr>
+<tr><td><code>favicon</code></td><td>Show site icons from the browser's local cache, without contacting the websites.</td></tr>
+<tr><td><code>https://api.gumroad.com/*</code></td><td>Verify a Pro license key.</td></tr>
+</table>
+
+<h2>Your control</h2>
+<ul>
+<li>Delete any session or snapshot inside the extension.</li>
+<li>Export all of your data as a file at any time, and import it again.</li>
+<li>Uninstalling TabKeep removes its stored data from your browser. Backup files you chose to keep in your Downloads folder are yours to delete.</li>
+</ul>
+
+<h2>Data sharing</h2>
+<p>TabKeep does not sell, share or transfer user data to anyone, for any purpose.</p>
+
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:kaiskills00@gmail.com">kaiskills00@gmail.com</a></p>
+</main>
+</body>
+</html>
